@@ -1,2 +1,6 @@
 # dotfiles
-dotfiles for Linux
+
+# Things to add
+#### Fisher
+#### Installation Script ?
+#### 
